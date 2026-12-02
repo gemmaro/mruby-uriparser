@@ -1,5 +1,9 @@
 # Change Log of mruby uriparser
 
+## 0.2.4 - 2026-12-02
+
+- No API changes.
+
 ## 0.2.3 - 2026-05-24
 
 - No API changes.
