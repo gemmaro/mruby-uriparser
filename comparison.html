@@ -1,3 +1,14 @@
+<style>
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  border: solid thin;
+  padding: 0.5em;
+}
+</style>
+<p>Bold methods are checked on 2026-12-02.</p>
 <table>
   <thead>
     <tr>
@@ -17,7 +28,7 @@
     <tr>
       <td>-</td>
       <td><code>URI.decode_www_form_component</code></td>
-      <td><code>URI.decode</code></td>
+      <td><code>URI.<b>decode</b></code></td>
       <td>-</td>
     </tr>
     <tr>
@@ -29,7 +40,7 @@
     <tr>
       <td>-</td>
       <td><code>URI.encode_www_form_component</code></td>
-      <td><code>URI.encode</code></td>
+      <td><code>URI.<b>encode</b></code></td>
       <td>-</td>
     </tr>
     <tr>
@@ -148,7 +159,7 @@
     <tr>
       <td><code>URIParser::URI#==</code></td>
       <td><code>URI::Generic#==</code></td>
-      <td>-</td>
+      <td><code>#<b>==</b></code></td>
       <td>-</td>
     </tr>
     <tr>
@@ -165,6 +176,15 @@
         </ul>
       </td>
       <td>-</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>-</td>
+      <td>-</td>
+      <td>
+        <pre><code>#<b>authority</b></code></pre>
+        <p>e.g. domain.tld:8080</p>
+      </td>
       <td>-</td>
     </tr>
     <tr>
@@ -188,7 +208,7 @@
     <tr>
       <td><code>URIParser::URI#fragment</code></td>
       <td><code>URI::Generic#fragment</code></td>
-      <td><code>URI::Parsed#fragment</code></td>
+      <td><code>URI::Parsed#<b>fragment</b></code></td>
       <td><code>UriParser::URI#fragment</code></td>
     </tr>
     <tr>
@@ -196,6 +216,24 @@
       <td><code>URI::Generic#fragment=</code></td>
       <td>-</td>
       <td><code>UriParser::URI#fragment=</code></td>
+    </tr>
+    <tr>
+      <td>-</td>
+      <td>-</td>
+      <td><code>#<b>has_credentials?</b></code></td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>-</td>
+      <td>-</td>
+      <td><code>#<b>has_query?</b></code></td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>-</td>
+      <td>-</td>
+      <td><code>#<b>has_fragment?</b></code></td>
+      <td>-</td>
     </tr>
     <tr>
       <td><code>URIParser::URI#hierarchical?</code></td>
@@ -206,7 +244,7 @@
     <tr>
       <td>-</td>
       <td><code>URI::Generic#host</code></td>
-      <td><code>URI::Parsed#host</code></td>
+      <td><code>URI::Parsed#<b>host</b></code></td>
       <td><code>UriParser::URI#host</code></td>
     </tr>
     <tr>
@@ -218,7 +256,7 @@
     <tr>
       <td><code>URIParser::URI#hostname</code></td>
       <td><code>URI::Generic#hostname</code></td>
-      <td>-</td>
+      <td><code>#<b>hostname</b></code></td>
       <td>-</td>
     </tr>
     <tr>
@@ -241,7 +279,10 @@
           <li><code>URI::Generic#normalize!</code></li>
         </ul>
       </td>
-      <td>-</td>
+      <td>
+        <pre><code>#<b>href</b></code></pre>
+        <p>WHATWG normalized.</p>
+      </td>
       <td><code>UriParser::URI#normalize!</code></td>
     </tr>
     <tr>
@@ -258,6 +299,15 @@
     </tr>
     <tr>
       <td>-</td>
+      <td>-</td>
+      <td>
+        <pre><code>#<b>origin</b></code></pre>
+        <p>e.g. <code>http://domain.tld:8080</code></p>
+      </td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>-</td>
       <td><code>URI::Generic#parser</code></td>
       <td>-</td>
       <td>-</td>
@@ -265,7 +315,7 @@
     <tr>
       <td>-</td>
       <td><code>URI::Generic#password</code></td>
-      <td>-</td>
+      <td><code>#<b>password</b></code></td>
       <td><code>UriParser::URI#password</code></td>
     </tr>
     <tr>
@@ -277,7 +327,7 @@
     <tr>
       <td><code>URIParser::URI#path</code></td>
       <td><code>URI::Generic#path</code></td>
-      <td><code>URI::Parsed#path</code></td>
+      <td><code>URI::Parsed#<b>path</b></code></td>
       <td><code>UriParser::URI#path</code></td>
     </tr>
     <tr>
@@ -289,7 +339,7 @@
     <tr>
       <td><code>URIParser::URI#port</code></td>
       <td><code>URI::Generic#port</code></td>
-      <td><code>URI::Parsed#port</code></td>
+      <td><code>URI::Parsed#<b>port</b></code></td>
       <td>
         <ul>
           <li><code>UriParser::URI#port</code></li>
@@ -311,7 +361,7 @@
     <tr>
       <td><code>URIParser::URI#query</code></td>
       <td><code>URI::Generic#query</code></td>
-      <td><code>URI::Parsed#query</code></td>
+      <td><code>URI::Parsed#<b>query</b></code></td>
       <td><code>UriParser::URI#query</code></td>
     </tr>
     <tr>
@@ -350,7 +400,7 @@
       <td>
         <ul>
           <li><code>URI::Parsed#schema</code></li>
-          <li><code>URI::Parsed#scheme</code></li>
+          <li><code>URI::Parsed#<b>scheme</b></code></li>
         </ul>
       </td>
       <td><code>UriParser::URI#scheme</code></td>
@@ -370,7 +420,10 @@
     <tr>
       <td><code>URIParser::URI#to_s</code></td>
       <td><code>URI::Generic#to_s</code></td>
-      <td><code>URI::Parsed#to_s</code></td>
+      <td>
+        <pre><code>URI::Parsed#<b>to_s</b></code></pre>
+        <p>Original input.</p>
+      </td>
       <td><code>UriParser::URI#to_s</code></td>
     </tr>
     <tr>
@@ -382,13 +435,13 @@
     <tr>
       <td>-</td>
       <td><code>URI::Generic#user=</code></td>
-      <td>-</td>
+      <td><code>#<b>username</b></code></td>
       <td>-</td>
     </tr>
     <tr>
       <td><code>URIParser::URI#userinfo</code></td>
       <td><code>URI::Generic#userinfo</code></td>
-      <td><code>URI::Parsed#userinfo</code></td>
+      <td><code>URI::Parsed#<b>userinfo</b></code></td>
       <td><code>UriParser::URI#userinfo</code></td>
     </tr>
     <tr>
