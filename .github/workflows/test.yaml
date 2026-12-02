@@ -23,7 +23,7 @@ jobs:
         uses: actions/cache@v5
         id: cache-mruby
         with:
-          path: mruby
+          path: mruby-checkout
           key: mruby-${{ matrix.os }}-${{ matrix.mruby-version }}
 
       - name: Install build dependencies (Ubuntu)
@@ -63,7 +63,7 @@ jobs:
         run: |
           curl -fsSL "https://github.com/mruby/mruby/archive/refs/tags/${{ matrix.mruby-version }}.tar.gz" \
             | tar xz
-          mv "mruby-${{ matrix.mruby-version }}" mruby
+          mv "mruby-${{ matrix.mruby-version }}" mruby-checkout
 
       - name: Build and run tests
         run: |
@@ -71,4 +71,4 @@ jobs:
           uriparser_prefix="${GITHUB_WORKSPACE}/uriparser-install"
           export C_INCLUDE_PATH="${uriparser_prefix}/include:${C_INCLUDE_PATH:-}"
           export LIBRARY_PATH="${uriparser_prefix}/lib:${LIBRARY_PATH:-}"
-          rake --directory "$PWD/mruby" all test
+          rake --directory "$PWD/mruby-checkout" all test
